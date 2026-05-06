@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / cache
+*.log
+*.tmp
+*.cache
+
+# Dependency directories
+**/vendor/
+**/node_modules/
+
+# Environment / secrets
+.env
+.env.*
+
